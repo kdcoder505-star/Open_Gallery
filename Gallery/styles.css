@@ -1,0 +1,41 @@
+body {
+  background: linear-gradient(135deg, #f5f7ff 0%, #eef2ff 100%);
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #0f172a, #2563eb);
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1rem 2rem rgba(15, 23, 42, 0.12) !important;
+}
+
+.gallery-card img,
+.feature-card img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.gallery-card img {
+  height: 220px;
+}
+
+.feature-card img {
+  height: 160px;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
